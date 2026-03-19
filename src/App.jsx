@@ -12,7 +12,7 @@ function App() {
           <Navbar></Navbar>
       </header>
       <main>
-        <h2 className='text-4xl mt-3'>Get Our Membership</h2>
+        <h2 className='text-4xl font-bold mt-3 text-center mb-4'>Get Our Membership</h2>
         <Suspense>
             <PricingOption pricingPromise = {pricingPromise}></PricingOption>
         </Suspense>
