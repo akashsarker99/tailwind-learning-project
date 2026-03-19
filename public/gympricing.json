@@ -1,0 +1,71 @@
+ [
+    {
+      "id": 1,
+      "name": "Basic",
+      "price": "$10",
+      "duration": "month",
+      "description": "Perfect for beginners starting their fitness journey",
+      "features": [
+        "Access to gym equipment",
+        "1 hour daily access",
+        "Locker facility",
+        "No trainer support"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Standard",
+      "price": "$20",
+      "duration": "month",
+      "description": "For regular fitness enthusiasts",
+      "features": [
+        "Full gym access",
+        "2 hours daily access",
+        "Locker + shower facility",
+        "Basic trainer guidance",
+        "Cardio & strength zone"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Premium",
+      "price": "$35",
+      "duration": "month",
+      "description": "Best for serious training",
+      "features": [
+        "Unlimited gym access",
+        "Personal trainer (limited sessions)",
+        "Diet plan guidance",
+        "Group classes (Zumba, Yoga)",
+        "Sauna access"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Pro Fitness",
+      "price": "$50",
+      "duration": "month",
+      "description": "Advanced plan for transformation goals",
+      "features": [
+        "Unlimited access (24/7)",
+        "Dedicated personal trainer",
+        "Custom workout + diet plan",
+        "All group classes included",
+        "Body composition tracking"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Elite",
+      "price": "$80",
+      "duration": "month",
+      "description": "All-inclusive VIP experience",
+      "features": [
+        "All Pro features",
+        "Private training sessions",
+        "Massage & recovery sessions",
+        "Priority support",
+        "VIP lounge access"
+      ]
+    }
+  ]
