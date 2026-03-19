@@ -1,16 +1,23 @@
+import { Suspense } from 'react';
 import './App.css'
 import Navbar from './components/navbar/Navbar'
+import PricingOption from './components/PricingOption'
 
+
+const pricingPromise = fetch('gympricing.json').then(res => res.json());
 function App() {
-
-
   return (
     <>
       <header>
           <Navbar></Navbar>
       </header>
-    <h1 className='text-4xl'>Hey This is React Project</h1>
-   
+      <main>
+        <h2 className='text-4xl mt-3'>Get Our Membership</h2>
+        <Suspense>
+            <PricingOption pricingPromise = {pricingPromise}></PricingOption>
+        </Suspense>
+      </main>
+      
     
     </>
   )
